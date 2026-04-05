@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\dostuppagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\dostuppagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\blocksooiandbacksoopagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\blocksooiandbacksoopagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\blockoperationpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\blockoperationpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\poiskvisiblpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\poiskvisiblpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\baseworkpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\baseworkpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\startpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\startpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|c:\\users\\1\\desktop\\dlya_luchshego_velikolepnogo_denisa_olegovicha\\okfs\\seleniumtest\\seleniumtest\\lokalpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{500B1864-DC4E-4ECB-9DBF-1034CACB30BC}|SeleniumTest\\SeleniumTest.csproj|solutionrelative:seleniumtest\\lokalpagetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "blockSooIandbacksooPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\blockSooIandbacksooPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\blockSooIandbacksooPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\blockSooIandbacksooPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\blockSooIandbacksooPageTest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:14:08.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dostupPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\dostupPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\dostupPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\dostupPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\dostupPageTest.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAcwKEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:10:43.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PoiskVisiblPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\PoiskVisiblPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\PoiskVisiblPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\PoiskVisiblPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\PoiskVisiblPageTest.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:09:02.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "blockoperationPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\blockoperationPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\blockoperationPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\blockoperationPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\blockoperationPageTest.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAkwAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:07:41.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StartPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\StartPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\StartPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\StartPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\StartPageTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T05:33:24.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "lokalPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\lokalPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\lokalPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\lokalPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\lokalPageTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:04:11.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseWorkPageTest.cs",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\BaseWorkPageTest.cs",
+              "RelativeDocumentMoniker": "SeleniumTest\\BaseWorkPageTest.cs",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\okfs\\SeleniumTest\\SeleniumTest\\BaseWorkPageTest.cs",
+              "RelativeToolTip": "SeleniumTest\\BaseWorkPageTest.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:05:51.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
